@@ -1,10 +1,19 @@
-function Home() {
-  return (
-    <main>
-      <h1>Home</h1>
-      <p>Welcome to the car rental service.</p>
-    </main>
-  )
-}
+import Navbar from "../../components/Navbar/Navbar";
+import Footer from "../../components/Footer/Footer";
 
-export default Home
+const Home = () => {
+  return (
+    <>
+      <Navbar />
+
+      <div style={{ minHeight: "70vh", padding: "40px" }}>
+        <h1>Home</h1>
+        <p>Welcome to the car rental service.</p>
+      </div>
+
+      <Footer />
+    </>
+  );
+};
+
+export default Home;

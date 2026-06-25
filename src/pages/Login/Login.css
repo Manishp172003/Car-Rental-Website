@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-container{
+  display:flex;
+  min-height:100vh;
+}
+
+.login-left{
+  flex:1.5;
+  background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee")
+  center center/cover no-repeat;
+}
+
+.login-right{
+  flex:1;
+  background:#fff;
+  padding:60px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.login-right h1{
+  font-size:64px;
+  font-weight:800;
+  color:#081c45;
+  line-height:1.1;
+  margin-bottom:15px;
+}
+
+.login-right p{
+  font-size:20px;
+  color:#64748b;
+  margin-bottom:25px;
+}
+
+.social-buttons{
+  display:flex;
+  gap:15px;
+  margin-bottom:25px;
+}
+
+.social-buttons button{
+  flex:1;
+  padding:14px;
+  border:1px solid #ddd;
+  background:white;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.divider{
+  text-align:center;
+  margin:20px 0;
+  color:#888;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+}
+
+label{
+  margin-bottom:8px;
+  font-weight:600;
+  color:#081c45;
+}
+
+input{
+  width:100%;
+  padding:15px;
+  margin-bottom:20px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  font-size:16px;
+}
+
+.signin-btn{
+  padding:16px;
+  background:#38BDF8;
+  color:white;
+  border:none;
+  border-radius:12px;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.signin-btn:hover{
+  background:#0EA5E9;
+}
+
+.signup-text{
+  text-align:center;
+  margin-top:20px;
+}
+
+.signup-text a{
+  color:#38BDF8;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* Tablet */
+@media (max-width:1024px){
+  .login-right{
+    padding:40px;
+  }
+
+  .login-right h1{
+    font-size:48px;
+  }
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+  .login-container{
+    flex-direction:column;
+  }
+
+  .login-left{
+    display:none;
+  }
+
+  .login-right{
+    width:100%;
+    padding:30px 20px;
+  }
+
+ @media (max-width:768px){
+
+  .login-right h1{
+    font-size:32px;
+  }
+
+  .login-right p{
+    font-size:16px;
+  }
+}
+
+  .social-buttons{
+    flex-direction:column;
+  }
+
+  .social-buttons button{
+    width:100%;
+  }
+
+  .signin-btn{
+    width:100%;
+  }
+}
+.signup-text,
+.forgot-text{
+  text-align:center;
+  margin-top:15px;
+}
+
+.forgot-text a,
+.signup-text a{
+  color:#38BDF8;
+  text-decoration:none;
+  font-weight:600;
+}
+.social-buttons button{
+  flex:1;
+  padding:14px;
+  border:1px solid #ddd;
+  background:white;
+  border-radius:10px;
+  cursor:pointer;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
